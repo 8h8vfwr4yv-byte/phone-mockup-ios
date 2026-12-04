@@ -14,6 +14,7 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.muse.phonemockup
         PRODUCT_NAME: PhoneMockup
         GENERATE_INFOPLIST_FILE: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         INFOPLIST_KEY_CFBundleDisplayName: "手机套壳"
         INFOPLIST_KEY_UILaunchStoryboardName: ""
         INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "把套好机框的宣传图保存到你的相册。"
